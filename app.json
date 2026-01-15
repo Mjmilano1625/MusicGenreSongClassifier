@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "MusicGenreSongClassifier",
-    "slug": "MusicGenreSongClassifier",
+    "name": "music-genre-app",
+    "slug": "music-genre-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "musicgenresongclassifier",
+    "scheme": "musicgenreapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
